@@ -1,0 +1,1 @@
+This page explains how to add a new poster in the app.
