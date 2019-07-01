@@ -5,11 +5,13 @@ Guideline to define the position of layers
 
 
 ## Y axis (depth position axis)
-* Background: `0.05`
-* Scene background: `0.1`
-* Scene title: `0.15`
-* Last layer: `0.25`
-* Other layers: between `0.12` and `0.23` 
+| Layer            | Value             |
+|------------------|-------------------|
+| Background       | `0.05`            |
+| Scene background | `0.1`             |
+| Scene title      | `0.15`            |
+| Last layer       | `0.25`            |
+| Other layers     | `0.12` <=> `0.23` |
 
 
 ## Z axis (vertical position axis)
