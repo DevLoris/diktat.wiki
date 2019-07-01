@@ -41,6 +41,7 @@ Create a new JSON file in the `public/api` folder.
 {
     "name": "[YOUR_POSTER_IDENTIFIER]", // Should be the name of the resource you had put in the assets 'AR Resource' folder
     "title": "[YOUR_POSTER_TITLE]",
+    "subtitle": "[YOUR_POSTER_SUBTITLE]",
     "text": "[YOUR_POSTER_TEXT]",
     "layers": [
         {
